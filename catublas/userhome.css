@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e7c4ee, #0072ff); 
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+
+}
+
+nav {
+    background: linear-gradient(to right, #e7c4ee, #0072ff); 
+    padding: 10px 20px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(229, 231, 238);
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.content {
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #0c0c0c; 
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.post {
+    background: linear-gradient(to right, #e7c4ee, #80b1ed); 
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+    color: #22415f;
+    font-size: 20px;
+}
+
+.post h3 {
+    color: #1b3f66; 
+}
+
+.post p {
+    font-size: 16px;
+    color: hsl(205, 100%, 73%);
+}
+
+
+hr {
+    border: none;
+    border-top: 2px solid #ff66b2; 
+    margin: 20px 0;
+}
+
+
+@media (max-width: 768px) {
+    .content {
+        padding: 15px;
+        width: 90%;
+    }
+    
+    nav {
+        font-size: 14px;
+    }
+}
